@@ -1,0 +1,21 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: noisytype-web
+spec:
+  ingressClassName: nginx
+  tls:
+    - hosts:
+        - noisytype.anyproject.dev
+      secretName: noisytype-web-tls
+  rules:
+    - host: noisytype.anyproject.dev
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: noisytype-web
+                port:
+                  name: http

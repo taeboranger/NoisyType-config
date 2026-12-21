@@ -1,0 +1,11 @@
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: noisytype-web-tls
+spec:
+  secretName: noisytype-web-tls
+  issuerRef:
+    name: letsencrypt-anyproject
+    kind: ClusterIssuer
+  dnsNames:
+    - noisytype.anyproject.dev
