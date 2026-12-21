@@ -4,4 +4,4 @@ resources:
   - ../../../base/noisytype-web
 images:
   - name: lightstone1/noisytype-web-prod
-    digest: sha256:c9e01a6d0966cc88340e26ac2f0b3365ff56c83c7b042b8b57b59d1347081a1c
+    digest: sha256:5e83bdaa7bc1a52e3f13155980ccf5e13318c487d43482ce22f7a7c3cd851e6f
